@@ -1,5 +1,5 @@
 # Sistema de Gestión de Mascotas
-**Danny Paul bravo:**
+**Danny Paul Bravo**
 
 ## ¿Qué hace cada programa?
 
